@@ -1,4 +1,6 @@
-# Vanilla JS 登入系統
+# 使用 Replit 建置的「登入系統網站」
+
+![](https://img.shields.io/badge/Creator-replit-orange?logo=replit&labelColor=white)
 
 > 使用 Vanilla JavaScript + SCSS + Vite 建立的前端登入系統
 
