@@ -1,0 +1,162 @@
+/**
+ * 主要樣式檔案
+ * 功能：匯入變數、混合，定義全域樣式與頁面樣式
+ */
+
+@import './variables';
+@import './mixins';
+
+/**
+ * 全域樣式重置
+ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: $font-family;
+  font-size: $font-size-base;
+  color: $text-color;
+  background-color: $bg-color;
+}
+
+#app {
+  height: 100%;
+}
+
+/**
+ * 登入頁面樣式
+ */
+.login-container {
+  @include flex-center;
+  height: 100%;
+  padding: $spacing-md;
+}
+
+.login-box {
+  @include card;
+  width: 100%;
+  max-width: 400px;
+
+  @include mobile {
+    padding: $spacing-lg;
+  }
+}
+
+.login-title {
+  font-size: $font-size-title;
+  text-align: center;
+  margin-bottom: $spacing-xl;
+  color: $primary-color;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+
+  label {
+    font-size: $font-size-base;
+    font-weight: 600;
+    color: $text-color;
+  }
+
+  input {
+    @include input-base;
+  }
+
+  .error-message {
+    display: none;
+    font-size: $font-size-small;
+    color: $danger-color;
+    margin-top: 4px;
+  }
+}
+
+.login-btn {
+  @include button-base;
+  background-color: $primary-color;
+  color: $white;
+  margin-top: $spacing-md;
+
+  &:hover {
+    background-color: $primary-dark;
+  }
+}
+
+/**
+ * 歡迎頁面樣式
+ */
+.welcome-container {
+  @include flex-center;
+  height: 100%;
+  padding: $spacing-md;
+}
+
+.welcome-box {
+  @include card;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+
+  @include mobile {
+    padding: $spacing-lg;
+  }
+}
+
+.welcome-title {
+  font-size: $font-size-title;
+  margin-bottom: $spacing-xl;
+  color: $primary-color;
+}
+
+.user-info {
+  background-color: $bg-color;
+  border-radius: $border-radius;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-xl;
+
+  .info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: $spacing-sm 0;
+    border-bottom: $border-width solid $border-color;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      gap: $spacing-xs;
+    }
+  }
+
+  .info-label {
+    font-weight: 600;
+    color: $text-color;
+  }
+
+  .info-value {
+    color: $text-light;
+  }
+}
+
+.logout-btn {
+  @include button-base;
+  background-color: $danger-color;
+  color: $white;
+
+  &:hover {
+    background-color: darken($danger-color, 10%);
+  }
+}

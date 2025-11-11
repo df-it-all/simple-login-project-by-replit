@@ -1,0 +1,90 @@
+/**
+ * SCSS 混合（Mixins）
+ * 功能：定義可重複使用的樣式模式
+ */
+
+/**
+ * 響應式設計 - 手機版
+ */
+@mixin mobile {
+  @media (max-width: $breakpoint-mobile) {
+    @content;
+  }
+}
+
+/**
+ * 響應式設計 - 平板版
+ */
+@mixin tablet {
+  @media (max-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+/**
+ * 響應式設計 - 桌面版
+ */
+@mixin desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+/**
+ * Flexbox 置中
+ */
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/**
+ * 卡片樣式
+ */
+@mixin card {
+  background: $white;
+  border-radius: $border-radius;
+  box-shadow: 0 2px 8px $shadow-color;
+  padding: $spacing-xl;
+}
+
+/**
+ * 按鈕基礎樣式
+ */
+@mixin button-base {
+  padding: $spacing-sm $spacing-lg;
+  border: none;
+  border-radius: $border-radius;
+  font-size: $font-size-base;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all $transition-speed ease;
+  
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px $shadow-color;
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+/**
+ * 輸入框基礎樣式
+ */
+@mixin input-base {
+  width: 100%;
+  padding: $spacing-sm;
+  border: $border-width solid $border-color;
+  border-radius: $border-radius;
+  font-size: $font-size-base;
+  font-family: $font-family;
+  transition: border-color $transition-speed ease;
+  
+  &:focus {
+    outline: none;
+    border-color: $primary-color;
+  }
+}
