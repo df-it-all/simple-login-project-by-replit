@@ -10,6 +10,7 @@ const STORAGE_KEY = 'loginUser';
  * @param {Object} userData - 使用者資料物件
  * @param {string} userData.username - 使用者名稱
  * @param {string} userData.loginTime - 登入時間
+ * @returns {void} 無回傳值
  */
 export function saveUser(userData) {
   try {
@@ -35,6 +36,7 @@ export function getUser() {
 
 /**
  * 從 localStorage 移除使用者資料
+ * @returns {void} 無回傳值
  */
 export function removeUser() {
   try {

@@ -9,6 +9,7 @@ import { navigateToLogin } from '../utils/router.js';
 /**
  * 渲染歡迎頁面
  * @param {HTMLElement} container - 要渲染內容的容器元素
+ * @returns {void} 無回傳值
  */
 export function renderWelcomePage(container) {
   const user = getUser();
@@ -50,6 +51,7 @@ export function renderWelcomePage(container) {
 /**
  * 處理登出邏輯
  * 功能：清除使用者資料並導向登入頁面
+ * @returns {void} 無回傳值
  */
 function handleLogout() {
   removeUser();

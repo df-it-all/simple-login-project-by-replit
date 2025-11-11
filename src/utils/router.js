@@ -10,6 +10,7 @@ import { renderWelcomePage } from '../pages/welcome.js';
 /**
  * 初始化路由系統
  * 功能：根據使用者登入狀態決定顯示哪個頁面
+ * @returns {void} 無回傳值
  */
 export function initRouter() {
   const app = document.getElementById('app');
@@ -30,6 +31,7 @@ export function initRouter() {
 /**
  * 導向登入頁面
  * 功能：清空容器並渲染登入頁面
+ * @returns {void} 無回傳值
  */
 export function navigateToLogin() {
   const app = document.getElementById('app');
@@ -42,6 +44,7 @@ export function navigateToLogin() {
 /**
  * 導向歡迎頁面
  * 功能：清空容器並渲染歡迎頁面
+ * @returns {void} 無回傳值
  */
 export function navigateToWelcome() {
   const app = document.getElementById('app');

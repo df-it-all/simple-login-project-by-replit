@@ -9,6 +9,7 @@ import { navigateToWelcome } from '../utils/router.js';
 /**
  * 渲染登入頁面
  * @param {HTMLElement} container - 要渲染內容的容器元素
+ * @returns {void} 無回傳值
  */
 export function renderLoginPage(container) {
   container.innerHTML = `
@@ -58,6 +59,7 @@ export function renderLoginPage(container) {
 /**
  * 處理登入表單提交
  * @param {Event} event - 表單提交事件
+ * @returns {void} 無回傳值
  */
 function handleLogin(event) {
   event.preventDefault();
@@ -116,6 +118,7 @@ function validatePassword(password) {
  * 顯示錯誤訊息
  * @param {string} elementId - 錯誤訊息元素的 ID
  * @param {string} message - 錯誤訊息內容
+ * @returns {void} 無回傳值
  */
 function showError(elementId, message) {
   const errorElement = document.getElementById(elementId);
@@ -127,6 +130,7 @@ function showError(elementId, message) {
 
 /**
  * 清除所有錯誤訊息
+ * @returns {void} 無回傳值
  */
 function clearErrors() {
   const errorElements = document.querySelectorAll('.error-message');

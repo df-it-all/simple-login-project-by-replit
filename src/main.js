@@ -9,6 +9,7 @@ import { initRouter } from './utils/router.js';
 /**
  * 初始化應用程式
  * 功能：當 DOM 載入完成後啟動路由系統
+ * @returns {void} 無回傳值
  */
 function init() {
   initRouter();

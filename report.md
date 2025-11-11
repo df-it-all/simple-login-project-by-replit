@@ -86,6 +86,35 @@ Sass 新版本推薦使用模組化的顏色函式，舊的全域函式將在未
 
 ---
 
+### 問題 3：函式註解不完整
+
+**問題描述：**  
+在第一次程式碼審查時，Architect 指出部分函式缺少完整的 `@returns` 註解標記，即使是無回傳值的函式也需要明確標註 `@returns {void} 無回傳值`。
+
+**缺少註解的函式：**
+- `handleLogin()` - login.js
+- `showError()` - login.js
+- `clearErrors()` - login.js
+- `handleLogout()` - welcome.js
+- `init()` - main.js
+- `initRouter()` - router.js
+- `navigateToLogin()` - router.js
+- `navigateToWelcome()` - router.js
+- `renderLoginPage()` - login.js
+- `renderWelcomePage()` - welcome.js
+- `saveUser()` - storage.js
+- `removeUser()` - storage.js
+
+**原因分析：**  
+初始撰寫時，只為部分函式添加了 `@returns` 標記，未能完全符合「所有函式必須包含用途、參數、回傳值說明」的需求。
+
+**解決方案：**  
+逐一為所有函式補充完整的 `@returns` 註解，包括無回傳值的函式也標註為 `@returns {void} 無回傳值`，確保註解的完整性與一致性。
+
+**實施時間：** 2025-11-11 05:58
+
+---
+
 ## 4. 技術實作細節
 
 ### 4.1 使用的技術棧
