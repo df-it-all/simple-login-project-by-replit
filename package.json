@@ -1,0 +1,18 @@
+{
+  "name": "vanilla-login-system",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["vanilla-js", "scss", "vite", "login-system"],
+  "author": "",
+  "license": "ISC",
+  "description": "使用 Vanilla JS + SCSS + Vite 建立的前端登入系統",
+  "dependencies": {
+    "sass": "^1.94.0",
+    "vite": "^7.2.2"
+  }
+}
